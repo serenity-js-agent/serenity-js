@@ -420557,6 +420557,7 @@
       "moduleId": "cucumber-1",
       "startedAt": "2026-12-21T19:01:02.821Z",
       "finishedAt": "2026-12-21T19:01:07.260Z",
+      "outcome": "passed",
       "outcomes": {
         "passed": 20,
         "failed": 0,
@@ -420564,13 +420565,13 @@
         "skipped": 0,
         "compromised": 0,
         "error": 0
-      },
-      "outcome": "passed"
+      }
     },
     {
       "moduleId": "cucumber-2",
       "startedAt": "2026-12-21T18:58:16.408Z",
       "finishedAt": "2026-12-21T18:58:23.999Z",
+      "outcome": "passed",
       "outcomes": {
         "passed": 20,
         "failed": 0,
@@ -420578,13 +420579,13 @@
         "skipped": 0,
         "compromised": 0,
         "error": 0
-      },
-      "outcome": "passed"
+      }
     },
     {
       "moduleId": "cucumber-3",
       "startedAt": "2026-12-21T18:57:52.567Z",
       "finishedAt": "2026-12-21T18:57:56.474Z",
+      "outcome": "passed",
       "outcomes": {
         "passed": 20,
         "failed": 0,
@@ -420592,13 +420593,13 @@
         "skipped": 0,
         "compromised": 0,
         "error": 0
-      },
-      "outcome": "passed"
+      }
     },
     {
       "moduleId": "cucumber-4",
       "startedAt": "2026-12-21T19:00:12.228Z",
       "finishedAt": "2026-12-21T19:00:21.429Z",
+      "outcome": "passed",
       "outcomes": {
         "passed": 20,
         "failed": 0,
@@ -420606,13 +420607,13 @@
         "skipped": 0,
         "compromised": 0,
         "error": 0
-      },
-      "outcome": "passed"
+      }
     },
     {
       "moduleId": "cucumber-5",
       "startedAt": "2026-12-21T19:00:44.138Z",
       "finishedAt": "2026-12-21T19:00:53.293Z",
+      "outcome": "passed",
       "outcomes": {
         "passed": 20,
         "failed": 0,
@@ -420620,13 +420621,13 @@
         "skipped": 0,
         "compromised": 0,
         "error": 0
-      },
-      "outcome": "passed"
+      }
     },
     {
       "moduleId": "cucumber-6",
       "startedAt": "2026-12-21T18:59:45.562Z",
       "finishedAt": "2026-12-21T18:59:53.029Z",
+      "outcome": "passed",
       "outcomes": {
         "passed": 20,
         "failed": 0,
@@ -420634,13 +420635,13 @@
         "skipped": 0,
         "compromised": 0,
         "error": 0
-      },
-      "outcome": "passed"
+      }
     },
     {
       "moduleId": "cucumber-7",
       "startedAt": "2026-12-21T19:00:41.040Z",
       "finishedAt": "2026-12-21T19:00:53.451Z",
+      "outcome": "passed",
       "outcomes": {
         "passed": 26,
         "failed": 0,
@@ -420648,13 +420649,13 @@
         "skipped": 0,
         "compromised": 0,
         "error": 0
-      },
-      "outcome": "passed"
+      }
     },
     {
       "moduleId": "cucumber-8-javascript-api",
       "startedAt": "2026-12-21T19:01:51.294Z",
       "finishedAt": "2026-12-21T19:02:02.102Z",
+      "outcome": "passed",
       "outcomes": {
         "passed": 27,
         "failed": 0,
@@ -420662,13 +420663,13 @@
         "skipped": 0,
         "compromised": 0,
         "error": 0
-      },
-      "outcome": "passed"
+      }
     },
     {
       "moduleId": "cucumber-8-legacy-api",
       "startedAt": "2026-12-21T19:02:06.282Z",
       "finishedAt": "2026-12-21T19:02:15.771Z",
+      "outcome": "passed",
       "outcomes": {
         "passed": 27,
         "failed": 0,
@@ -420676,13 +420677,13 @@
         "skipped": 0,
         "compromised": 0,
         "error": 0
-      },
-      "outcome": "passed"
+      }
     },
     {
       "moduleId": "cucumber-9",
       "startedAt": "2026-12-21T18:57:49.173Z",
       "finishedAt": "2026-12-21T18:58:03.847Z",
+      "outcome": "passed",
       "outcomes": {
         "passed": 27,
         "failed": 0,
@@ -420690,13 +420691,13 @@
         "skipped": 0,
         "compromised": 0,
         "error": 0
-      },
-      "outcome": "passed"
+      }
     },
     {
       "moduleId": "cucumber-10",
       "startedAt": "2026-12-21T18:58:08.193Z",
       "finishedAt": "2026-12-21T18:58:25.243Z",
+      "outcome": "passed",
       "outcomes": {
         "passed": 27,
         "failed": 0,
@@ -420704,13 +420705,13 @@
         "skipped": 0,
         "compromised": 0,
         "error": 0
-      },
-      "outcome": "passed"
+      }
     },
     {
       "moduleId": "cucumber-11",
       "startedAt": "2026-12-21T18:59:38.967Z",
       "finishedAt": "2026-12-21T18:59:50.951Z",
+      "outcome": "passed",
       "outcomes": {
         "passed": 27,
         "failed": 0,
@@ -420718,13 +420719,13 @@
         "skipped": 0,
         "compromised": 0,
         "error": 0
-      },
-      "outcome": "passed"
+      }
     },
     {
       "moduleId": "cucumber-12",
       "startedAt": "2026-12-21T18:58:19.528Z",
       "finishedAt": "2026-12-21T18:58:37.724Z",
+      "outcome": "passed",
       "outcomes": {
         "passed": 27,
         "failed": 0,
@@ -420732,13 +420733,13 @@
         "skipped": 0,
         "compromised": 0,
         "error": 0
-      },
-      "outcome": "passed"
+      }
     },
     {
       "moduleId": "cucumber-13",
       "startedAt": "2026-12-21T19:00:05.738Z",
       "finishedAt": "2026-12-21T19:00:19.323Z",
+      "outcome": "passed",
       "outcomes": {
         "passed": 27,
         "failed": 0,
@@ -420746,13 +420747,13 @@
         "skipped": 0,
         "compromised": 0,
         "error": 0
-      },
-      "outcome": "passed"
+      }
     },
     {
       "moduleId": "html-reporter",
       "startedAt": "2026-12-21T18:58:13.120Z",
       "finishedAt": "2026-12-21T19:01:39.199Z",
+      "outcome": "passed",
       "outcomes": {
         "passed": 276,
         "failed": 0,
@@ -420760,13 +420761,13 @@
         "skipped": 0,
         "compromised": 0,
         "error": 0
-      },
-      "outcome": "passed"
+      }
     },
     {
       "moduleId": "jasmine",
       "startedAt": "2026-12-21T19:00:51.424Z",
       "finishedAt": "2026-12-21T19:00:56.192Z",
+      "outcome": "passed",
       "outcomes": {
         "passed": 20,
         "failed": 0,
@@ -420774,13 +420775,13 @@
         "skipped": 0,
         "compromised": 0,
         "error": 0
-      },
-      "outcome": "passed"
+      }
     },
     {
       "moduleId": "jasmine-5",
       "startedAt": "2026-12-21T18:58:06.020Z",
       "finishedAt": "2026-12-21T18:58:12.717Z",
+      "outcome": "passed",
       "outcomes": {
         "passed": 20,
         "failed": 0,
@@ -420788,13 +420789,13 @@
         "skipped": 0,
         "compromised": 0,
         "error": 0
-      },
-      "outcome": "passed"
+      }
     },
     {
       "moduleId": "mocha",
       "startedAt": "2026-12-21T19:01:07.917Z",
       "finishedAt": "2026-12-21T19:01:14.110Z",
+      "outcome": "passed",
       "outcomes": {
         "passed": 21,
         "failed": 0,
@@ -420802,13 +420803,13 @@
         "skipped": 0,
         "compromised": 0,
         "error": 0
-      },
-      "outcome": "passed"
+      }
     },
     {
       "moduleId": "playwright-electron",
       "startedAt": "2026-12-21T19:00:18.330Z",
       "finishedAt": "2026-12-21T19:00:21.105Z",
+      "outcome": "passed",
       "outcomes": {
         "passed": 24,
         "failed": 0,
@@ -420816,13 +420817,13 @@
         "skipped": 0,
         "compromised": 0,
         "error": 0
-      },
-      "outcome": "passed"
+      }
     },
     {
       "moduleId": "playwright-test",
       "startedAt": "2026-12-21T18:58:02.125Z",
       "finishedAt": "2026-12-21T18:59:40.154Z",
+      "outcome": "passed",
       "outcomes": {
         "passed": 68,
         "failed": 0,
@@ -420830,13 +420831,13 @@
         "skipped": 0,
         "compromised": 0,
         "error": 0
-      },
-      "outcome": "passed"
+      }
     },
     {
       "moduleId": "playwright-test-ct",
       "startedAt": "2026-12-21T18:58:02.808Z",
       "finishedAt": "2026-12-21T18:58:04.300Z",
+      "outcome": "passed",
       "outcomes": {
         "passed": 12,
         "failed": 0,
@@ -420844,13 +420845,13 @@
         "skipped": 0,
         "compromised": 0,
         "error": 0
-      },
-      "outcome": "passed"
+      }
     },
     {
       "moduleId": "playwright-web",
       "startedAt": "2026-12-21T18:58:27.896Z",
       "finishedAt": "2026-12-21T18:59:35.905Z",
+      "outcome": "passed",
       "outcomes": {
         "passed": 587,
         "failed": 0,
@@ -420858,13 +420859,13 @@
         "skipped": 0,
         "compromised": 0,
         "error": 0
-      },
-      "outcome": "passed"
+      }
     },
     {
       "moduleId": "protractor-cucumber",
       "startedAt": "2026-12-21T18:58:32.412Z",
       "finishedAt": "2026-12-21T18:58:36.449Z",
+      "outcome": "passed",
       "outcomes": {
         "passed": 3,
         "failed": 0,
@@ -420872,13 +420873,13 @@
         "skipped": 0,
         "compromised": 0,
         "error": 0
-      },
-      "outcome": "passed"
+      }
     },
     {
       "moduleId": "protractor-jasmine",
       "startedAt": "2026-12-21T18:58:41.446Z",
       "finishedAt": "2026-12-21T18:58:50.675Z",
+      "outcome": "passed",
       "outcomes": {
         "passed": 7,
         "failed": 0,
@@ -420886,13 +420887,13 @@
         "skipped": 0,
         "compromised": 0,
         "error": 0
-      },
-      "outcome": "passed"
+      }
     },
     {
       "moduleId": "protractor-mocha",
       "startedAt": "2026-12-21T18:58:55.724Z",
       "finishedAt": "2026-12-21T18:59:07.476Z",
+      "outcome": "passed",
       "outcomes": {
         "passed": 8,
         "failed": 0,
@@ -420900,13 +420901,13 @@
         "skipped": 0,
         "compromised": 0,
         "error": 0
-      },
-      "outcome": "passed"
+      }
     },
     {
       "moduleId": "protractor-web",
       "startedAt": "2026-12-21T18:58:10.018Z",
       "finishedAt": "2026-12-21T18:59:17.752Z",
+      "outcome": "passed",
       "outcomes": {
         "passed": 568,
         "failed": 0,
@@ -420914,13 +420915,13 @@
         "skipped": 0,
         "compromised": 0,
         "error": 0
-      },
-      "outcome": "passed"
+      }
     },
     {
       "moduleId": "rest",
       "startedAt": "2026-12-21T19:01:02.772Z",
       "finishedAt": "2026-12-21T19:01:03.034Z",
+      "outcome": "passed",
       "outcomes": {
         "passed": 7,
         "failed": 0,
@@ -420928,13 +420929,13 @@
         "skipped": 0,
         "compromised": 0,
         "error": 0
-      },
-      "outcome": "passed"
+      }
     },
     {
       "moduleId": "serenity-bdd",
       "startedAt": "2026-12-21T18:58:04.197Z",
       "finishedAt": "2026-12-21T18:58:04.238Z",
+      "outcome": "passed",
       "outcomes": {
         "passed": 13,
         "failed": 0,
@@ -420942,13 +420943,13 @@
         "skipped": 0,
         "compromised": 0,
         "error": 0
-      },
-      "outcome": "passed"
+      }
     },
     {
       "moduleId": "webdriverio-8-cucumber",
       "startedAt": "2026-12-21T18:58:07.247Z",
       "finishedAt": "2026-12-21T18:58:28.065Z",
+      "outcome": "passed",
       "outcomes": {
         "passed": 2,
         "failed": 0,
@@ -420956,13 +420957,13 @@
         "skipped": 0,
         "compromised": 0,
         "error": 0
-      },
-      "outcome": "passed"
+      }
     },
     {
       "moduleId": "webdriverio-8-jasmine",
       "startedAt": "2026-12-21T18:58:32.247Z",
       "finishedAt": "2026-12-21T18:59:32.180Z",
+      "outcome": "passed",
       "outcomes": {
         "passed": 6,
         "failed": 0,
@@ -420970,13 +420971,13 @@
         "skipped": 0,
         "compromised": 0,
         "error": 0
-      },
-      "outcome": "passed"
+      }
     },
     {
       "moduleId": "webdriverio-8-mocha",
       "startedAt": "2026-12-21T18:59:34.533Z",
       "finishedAt": "2026-12-21T19:00:53.655Z",
+      "outcome": "passed",
       "outcomes": {
         "passed": 8,
         "failed": 0,
@@ -420984,13 +420985,13 @@
         "skipped": 0,
         "compromised": 0,
         "error": 0
-      },
-      "outcome": "passed"
+      }
     },
     {
       "moduleId": "webdriverio-8-web-devtools",
       "startedAt": "2026-12-21T18:58:38.990Z",
       "finishedAt": "2026-12-21T19:02:21.436Z",
+      "outcome": "passed",
       "outcomes": {
         "passed": 574,
         "failed": 0,
@@ -420998,13 +420999,13 @@
         "skipped": 0,
         "compromised": 0,
         "error": 0
-      },
-      "outcome": "passed"
+      }
     },
     {
       "moduleId": "webdriverio-8-web-webdriver",
       "startedAt": "2026-12-21T18:58:31.031Z",
       "finishedAt": "2026-12-21T19:02:28.103Z",
+      "outcome": "passed",
       "outcomes": {
         "passed": 574,
         "failed": 0,
@@ -421012,13 +421013,13 @@
         "skipped": 0,
         "compromised": 0,
         "error": 0
-      },
-      "outcome": "passed"
+      }
     },
     {
       "moduleId": "webdriverio-cucumber",
       "startedAt": "2026-12-21T18:59:58.897Z",
       "finishedAt": "2026-12-21T19:00:06.557Z",
+      "outcome": "passed",
       "outcomes": {
         "passed": 2,
         "failed": 0,
@@ -421026,13 +421027,13 @@
         "skipped": 0,
         "compromised": 0,
         "error": 0
-      },
-      "outcome": "passed"
+      }
     },
     {
       "moduleId": "webdriverio-jasmine",
       "startedAt": "2026-12-21T19:00:10.675Z",
       "finishedAt": "2026-12-21T19:00:33.325Z",
+      "outcome": "passed",
       "outcomes": {
         "passed": 7,
         "failed": 0,
@@ -421040,13 +421041,13 @@
         "skipped": 0,
         "compromised": 0,
         "error": 0
-      },
-      "outcome": "passed"
+      }
     },
     {
       "moduleId": "webdriverio-mocha",
       "startedAt": "2026-12-21T19:00:35.473Z",
       "finishedAt": "2026-12-21T19:00:59.949Z",
+      "outcome": "passed",
       "outcomes": {
         "passed": 8,
         "failed": 0,
@@ -421054,13 +421055,13 @@
         "skipped": 0,
         "compromised": 0,
         "error": 0
-      },
-      "outcome": "passed"
+      }
     },
     {
       "moduleId": "webdriverio-web",
       "startedAt": "2026-12-21T19:00:19.504Z",
       "finishedAt": "2026-12-21T19:02:03.138Z",
+      "outcome": "passed",
       "outcomes": {
         "passed": 573,
         "failed": 0,
@@ -421068,8 +421069,7 @@
         "skipped": 0,
         "compromised": 0,
         "error": 0
-      },
-      "outcome": "passed"
+      }
     }
   ]
 }
